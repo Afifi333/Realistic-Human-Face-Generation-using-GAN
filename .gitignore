@@ -1,0 +1,25 @@
+# Dataset (downloaded via Kaggle, not part of the repo)
+data/
+
+# Model checkpoints (large, regenerable by re-running the notebook)
+checkpoints/
+checkpoints_sn/
+
+# Per-epoch sample grids / loss curves (large in bulk; highlights are copied into assets/)
+samples/
+samples_sn/
+
+# Old .py backup, no longer part of the project
+face-gan.zip
+
+# Session notes, not for the public repo
+SESSION_SUMMARY.md
+
+# Duplicates of assets/ generated at the repo root by generate.py-style calls
+/generated_faces.png
+/training_progress_comparison.png
+
+# Jupyter / Python housekeeping
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
